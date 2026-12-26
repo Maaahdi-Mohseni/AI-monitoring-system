@@ -222,3 +222,56 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 .DS_Store
+.venv/
+
+# AI / ML datasets
+data/raw/*
+data/interim/*
+data/processed/*
+
+# Preserve dataset folder structure
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# Model weights
+models/pretrained/*
+models/trained/*
+
+# Preserve model folder structure
+!models/pretrained/.gitkeep
+!models/trained/.gitkeep
+
+# Experiment tracking
+runs/
+wandb/
+mlruns/
+lightning_logs/
+
+# Training outputs
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Logs
+logs/
+*.log
+
+# Local environment variables
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+
+# Vim temporary files
+*.swp
+*.swo
+
+# Local dataset archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
